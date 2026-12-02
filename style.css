@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+nav{
+    padding: 20px;
+}
+.logo{
+    display: inline-block;
+    font-weight: bold;
+}
+
+.menu{
+    display: inline-block;
+    list-style: none;
+    text-align: center;
+    width: 80%;
+}
+
+.menu li{
+    display: inline;
+    margin:0 15px;
+}
+.menu a{
+    color: grey;
+    text-decoration: none;
+}
+.user{
+    text-align: right;
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 10px;
+    background-color: lightblue;
+    color: blue;
+
+}
+
+.hero{
+    display: flex;
+    min-height: 90vh;
+}
+.left{
+    color: rgb(79, 76, 76);
+    display:inline-block;
+    width: 50%;
+    padding: 100px 50px 0px;
+}
+.left h1{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.left span{
+    color:rgb(20, 182, 237)
+}
+
+.left p{
+    color: grey;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.left button{
+    border-radius: 8px;
+    padding: 13px 25px;
+    background-color: rgb(20, 182, 237);
+    color: white;
+    border: none;
+}
+.left button:hover{
+    transform: rotate(-10deg);
+}
+
+.right {
+    display: inline-block;
+    width: 45%;
+    text-align: center;
+}
+
+.right img{
+    width: 70%;
+    margin-top: 65px;
+}
+
+@media (width <= 768px){
+    nav{
+        font-size: 1rem;
+    }
+    .left h1{
+        font-size: 20px
+    }
+    .left p{
+        font-size: 10px;
+    }
+    .right img{
+        width: 60%;
+    }
+    
+}
+
+@media (width <= 370px){
+    .menu a{
+        display: none;
+    }
+    .hero{
+        flex-direction: column;
+    }
+}
